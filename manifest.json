@@ -1,0 +1,13 @@
+{
+  "id": "nstr.teammate-access-remote",
+  "name": "Teammate access (remote agents)",
+  "apiVersion": 1,
+  "description": "Let approved teammates talk to your agents, including hosted Builderlab agents, by @mentioning them in a channel. For hosted agents it posts their question as you, with their name on it. Fork of Ting-Ya Chang's Teammate access.",
+  "discovery": {
+    "category": "developer-tools-and-integrations",
+    "tags": [
+      "Agents",
+      "Teams"
+    ]
+  }
+}
